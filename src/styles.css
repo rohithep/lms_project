@@ -1,0 +1,132 @@
+.login {
+  background: white;
+  width: 320px;
+  padding: 20px;
+  margin: 80px auto;
+  border-radius: 8px;
+}
+
+.login input, select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+/* ===== GLOBAL ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* ===== LOGIN PAGE ===== */
+.login {
+  width: 360px;
+  background: #ffffff;
+  padding: 30px;
+  margin: 100px auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.login h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.login select,
+.login input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login input:focus,
+.login select:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.login button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.login button:hover {
+  background: #2980b9;
+}
+
+.hint {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 10px;
+  color: #777;
+}
+
+/* ===== DASHBOARD ===== */
+.dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+.dashboard h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* ===== INFO CARDS ===== */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #34495e;
+}
+
+/* ===== COURSE LIST ===== */
+.course {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.course p {
+  margin: 0;
+  font-weight: 500;
+}
+
+progress {
+  width: 200px;
+  height: 10px;
+}
+
+/* ===== LIST ===== */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 8px 0;
+}
